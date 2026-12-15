@@ -1,0 +1,13 @@
+{
+  "name": "five-province-ten-days-seo-project",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:indexable": "node scripts/build.mjs --indexable",
+    "check": "node scripts/check.mjs",
+    "audit:layout": "node scripts/layout-audit.mjs",
+    "dev": "node scripts/serve.mjs"
+  }
+}

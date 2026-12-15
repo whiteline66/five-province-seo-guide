@@ -1,0 +1,76 @@
+{
+  "generatedAt": "2026-12-15T07:52:25.521Z",
+  "requestedIndexable": true,
+  "indexable": true,
+  "reason": "站点允许收录",
+  "baseUrl": "https://five-province-ten-days-guide.netlify.app",
+  "pageCount": 10,
+  "uniqueTitleCount": 10,
+  "uniqueDescriptionCount": 10,
+  "duplicateTitles": [],
+  "duplicateDescriptions": [],
+  "draftPlaceholders": [],
+  "sitemapUrlCount": 10,
+  "pages": [
+    {
+      "path": "/",
+      "title": "陕豫苏皖赣10天路线：广州出发火车加自驾学生行程",
+      "descriptionLength": 61,
+      "updated": "2026-12-13"
+    },
+    {
+      "path": "/itinerary/",
+      "title": "陕豫苏皖赣10天每日行程：西安洛阳开封南京黄山时间线",
+      "descriptionLength": 59,
+      "updated": "2026-12-13"
+    },
+    {
+      "path": "/xian/",
+      "title": "西安两天行程：城墙、陕西历史博物馆与兵马俑攻略",
+      "descriptionLength": 52,
+      "updated": "2026-12-12"
+    },
+    {
+      "path": "/luoyang-kaifeng/",
+      "title": "洛阳开封两日路线：龙门石窟、洛邑古城、开封府与清明上河园",
+      "descriptionLength": 47,
+      "updated": "2026-12-10"
+    },
+    {
+      "path": "/nanjing/",
+      "title": "南京两日行程：明孝陵、中山陵与遇难同胞纪念馆路线",
+      "descriptionLength": 53,
+      "updated": "2026-12-13"
+    },
+    {
+      "path": "/huangshan/",
+      "title": "南京到黄山两日路线：宣城中转、云谷索道上山与玉屏索道下山",
+      "descriptionLength": 53,
+      "updated": "2026-12-13"
+    },
+    {
+      "path": "/food/",
+      "title": "陕豫苏皖赣10天城市美食：14项店面、人均价格与评分",
+      "descriptionLength": 54,
+      "updated": "2026-12-13"
+    },
+    {
+      "path": "/transport/",
+      "title": "陕豫苏皖赣10天交通住宿：火车、租车与酒店位置整理",
+      "descriptionLength": 53,
+      "updated": "2026-12-13"
+    },
+    {
+      "path": "/official-info/",
+      "title": "陕豫苏皖赣行程官方信息核验：门票、预约与交通规则",
+      "descriptionLength": 60,
+      "updated": "2026-12-13"
+    },
+    {
+      "path": "/budget-faq/",
+      "title": "陕豫苏皖赣10天费用与常见问题：已知人均预算和预约说明",
+      "descriptionLength": 54,
+      "updated": "2026-12-13"
+    }
+  ]
+}
